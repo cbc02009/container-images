@@ -8,10 +8,9 @@ variable "VERSION" {
   // Pinned manually to upstream master commit 66ac87f (2026-11-22).
   // Why not a Renovate-tracked github-release: SwarmUI has published nothing
   // newer than 0.9.8-Beta (2026-02-06), whose Model Downloader cannot resolve
-  // civitai.com/api/download/models/<id>?fileId=<id> links — it 404s the wrong
-  // metadata endpoint (/api/v1/models/<versionId>?fileId=...). The fix exists
-  // only on master so far. Renovate tracking is intentionally disabled here;
-  // restore the comment
+  // model-download links that carry a file-id query parameter (it 404s the
+  // wrong metadata endpoint). The fix exists only on master so far. Renovate
+  // tracking is intentionally disabled here; restore the comment
   // "# renovate: datasource=github-releases depName=mcmonkeyprojects/SwarmUI"
   // directly above the default once upstream tags a release that includes the
   // rewritten downloader.
